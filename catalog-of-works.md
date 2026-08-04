@@ -85,6 +85,8 @@ Please contact me if you wish to perform a piece or get access to a score.
 
 #### Works in Progress
 
+*Partita Sopra La Romanesca (after Froberger)* for Solo Keyboardist
+
 *Fragments of a Lover's Discourse: Cento-Madrigali*, Book of Madrigals for SATTB, or SATB plus Instrumentalist (texts by Roland Barthes\*, Alain de Lille, Marianne Moore, Giordano Bruno, Octavio Paz\*, St. John of the Cross, Jaden Smith) - currently ~35' long <br />
 &emsp;\* texts used without permission
 
