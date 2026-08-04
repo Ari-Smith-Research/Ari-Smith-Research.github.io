@@ -18,7 +18,9 @@ permalink: /recordings/
   <a href="../catalog-of-works"><asub>Catalog of Scores</asub></a>
 </div>
 
-In addition to the below recordings, I have a forthcoming double-length album with Laminal Animil, which is seeking a record label for publication.
+*Of Extra-Human Feelings* by Laminal Animil (Luke Leavitt, Tim Russell, and Ari Smith), published by Through Mediums, 2026
+
+<iframe style="border: 0; width: 100%; height: 120px;" src="https://bandcamp.com/EmbeddedPlayer/album=2640511131/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/" seamless><a href="https://throughmediums.bandcamp.com/album/of-extra-human-feelings">Of Extra - Human Feelings by Laminal Animil</a></iframe>
 
 *Curb Furniture* full set at Communication, Madison, WI, 5/30/2025
 
