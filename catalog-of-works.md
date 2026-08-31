@@ -25,6 +25,9 @@ Please contact me if you wish to perform a piece or get access to a score.
 
 #### Selected Completed Works (in Reverse Chronological Order)
 
+*Partita Sopra La Romanesca (in a Rough Imitation of M. Froberger and his Contemporaries)* for Solo Harpsichordist - 2026, 13'
+&emsp; 8 variations with interludes on the Romanesca form
+
 *The Inter-States of Brandenburg and Minnesconsin,* an extended coda to J.S. Bach's Brandenburg no. 1 Adagio, for (at minimum) 3 Oboes, 2 Violins, Viola, and Continuo, 2026, <br />
 &emsp; ca. 8', or twice that with repeats for continuo embellishments, <br />
 &emsp; after Jonathan Kramer's *The Time of Music*, and my current living situation
@@ -84,8 +87,6 @@ Please contact me if you wish to perform a piece or get access to a score.
 *Skylines and (B-2) Spirits* for Solo Harpsichordist - 2018, 5' [link](https://soundcloud.com/ari-smith-658926111/skylines-and-b-2-spirits-for-harpsichord)
 
 #### Works in Progress
-
-*Partita Sopra La Romanesca (after Froberger)* for Solo Keyboardist
 
 *Fragments of a Lover's Discourse: Cento-Madrigali*, Book of Madrigals for SATTB, or SATB plus Instrumentalist (texts by Roland Barthes\*, Alain de Lille, Marianne Moore, Giordano Bruno, Octavio Paz\*, St. John of the Cross, Jaden Smith) - currently ~35' long <br />
 &emsp;\* texts used without permission
