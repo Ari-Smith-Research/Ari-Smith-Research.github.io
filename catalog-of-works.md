@@ -25,7 +25,7 @@ Please contact me if you wish to perform a piece or get access to a score.
 
 #### Selected Completed Works (in Reverse Chronological Order)
 
-*Partita Sopra La Romanesca (in a Rough Imitation of M. Froberger and his Contemporaries)* for Solo Harpsichordist - 2026, 13'
+*Partita Sopra La Romanesca (in a Rough Imitation of M. Froberger and his Contemporaries)* for Solo Harpsichordist - 2026, 13' <br />
 &emsp; 8 variations with interludes on the Romanesca form
 
 *The Inter-States of Brandenburg and Minnesconsin,* an extended coda to J.S. Bach's Brandenburg no. 1 Adagio, for (at minimum) 3 Oboes, 2 Violins, Viola, and Continuo, 2026, <br />
