@@ -41,13 +41,15 @@ CIDS 215: Data Science For Everyone
 
 CIDS 239: Intro to Applied Data Science
 
-*CIDS 289/MNGT 389: Business AI
+CIDS 289/MNGT 389: Business Applications of Artificial Intelligence
 
 *CIDS 451: Artificial Intelligence
 
 *CIDS 733: Computing for Data Science and Big Data Analysis
 
+*CIDS 734: Designing and Maintaining Artificial Intelligence Systems
+
 *MNGT 750: Business Analytics
 
-Beyond River Falls, I was also primary instructor of ISYE 521: Machine Learning in Action at UW Madison in the years 2024-2026
+Beyond River Falls, I was also primary instructor of ISYE 521: Machine Learning in Action at UW Madison in the years 2024-2026, and have previously acted as a teaching assistant in coursework on operations research modelling, industrial statistics, and health systems engineering.
 
