@@ -26,5 +26,3 @@
 ## University of Wisconsin, River Falls
 
 ### Academic (Operations Research, STS), Composer, Improviser
-
-#### [Analytics for Human Development Lab (A4HD)](https://a4hd.github.io)
