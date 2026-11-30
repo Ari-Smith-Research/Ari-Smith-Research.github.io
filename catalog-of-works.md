@@ -49,7 +49,8 @@ Please contact me if you wish to perform a piece or get access to a score.
 (Fantasia on) *Nickel Under the Foot* (from Marc Blitzstein's *The Cradle Will Rock*) for Percussionist and Soprano Saxophonist - 2023, 2' <br />
 &emsp; intended as an encore piece alongside *Coffee Grinder for T-Bone Slim*
 
-*Tar-Tenney Tones* for Solo Contrabassist (realization of James Tenney's *For Percussion Perhaps, or... (Night)*) - 2022, 10' [link](https://soundcloud.com/ari-smith-658926111/tar-tenney-tones-for-solo-contrabassist)
+*Tar-Tenney Tones* for Solo Contrabassist (a realization of James Tenney's *For Percussion Perhaps, or... (Night)*) - 2022, 10' [link](https://soundcloud.com/ari-smith-658926111/tar-tenney-tones-for-solo-contrabassist) <br />
+&emsp; written in 11-limit Just Intonation
 
 *Power Tools II: Coffee Grinder for T-bone Slim* for Percussionist and Alto Saxophonist - 2022, 7.5' [link](https://youtu.be/45t_ISW6QEs?si=0FKVocvGZUFpNhn2) <br />
 &emsp; commissioned by [Greg Riss](https://www.lawrence.edu/people/gregory-riss-lecturer-of-music) and [Joe Connor](http://www.josephconnormusic.com/)
@@ -64,7 +65,7 @@ Please contact me if you wish to perform a piece or get access to a score.
 
 *If on a Winter's Night a Thrill... (After Italo Calvino)* for 2-Channel Fixed Media - 2021, 6'42" [link](https://soundcloud.com/ari-smith-658926111/sets/if-on-a-summers-night-a-thrill)
 
-*Contour Without Cut (Barad in Penthesilea)* (after Karen Barad, Italo Calvino, Sam Gilliam, Bruno Latour, George Lewis, and Roscoe Mitchell) for Celesta-Player - 2021, 10'
+*Contour Without Cut* (after Karen Barad, Italo Calvino, Sam Gilliam, Bruno Latour, George Lewis, and Roscoe Mitchell) for Celesta-Player - 2021, 10'
 
 *Death and Transliteration* for Mezzo-Soprano and Cellist (text by the composer) - 2021, 2'
 
