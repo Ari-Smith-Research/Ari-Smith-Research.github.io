@@ -19,11 +19,9 @@ permalink: /upcoming/
 </div>
 
 
-June 19. Obbink Distilling, St Joseph MN, with the Feestet
 
-July 12. North Street Cabaret (Madison WI), hosting jazz jam with Feestet
 
-LAMINAL ANIMIL ALBUM RELEASE TOUR:
+====LAMINAL ANIMIL ALBUM RELEASE TOUR====
 
 July 30. Resource, Minneapolis MN (sharing a bill with Adam Zahller)
 
@@ -33,6 +31,16 @@ August 2. Bridgeport Music Collective, Chicago IL
 
 August 3. North Street Cabaret, Madison WI
 
-MORE TBA
+August 6. PS1, Iowa City IA
+
+August 7. Dubuque Area Artists Collective, Dubuque IA
+
+August 8. Arkadia Center/The Commons, Viroqua WI
+
+August 9. The Jazz Gallery Center for the Arts, Milwaukee WI
+
+============================================
 
 August 21. Hard Rock Casino, Rockford IL, with the Feestet
+
+December 5, Volstead's, Minneapolis MN, with the Feestet
